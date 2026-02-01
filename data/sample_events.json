@@ -1,0 +1,9 @@
+{
+  "event_type": "ci_failure",
+  "repo": "payments-service",
+  "details": {
+    "tests_failed": 4,
+    "recent_commits": 5,
+    "error": "Schema mismatch in API response"
+  }
+}
